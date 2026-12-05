@@ -201,6 +201,11 @@
    "date": "2026-12-03 00:00:00+00:00",
    "equity": 1000.0,
    "price": 52857.92
+  },
+  {
+   "date": "2026-12-04 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 45499.68
   }
  ],
  "ai_log": [
@@ -788,8 +793,23 @@
    "confidence": 0.95,
    "reason": "The entry occurs on an outsized panic sell-off candle with spiked volume and ATR, into a strong established downtrend far below the trend SMA.",
    "error": null
+  },
+  {
+   "date": "2026-12-04 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-05T07:33:49.520014+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 45499.68,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.95,
+   "reason": "Severe market capitulation with ATR spiking dramatically and massive down candles breaking far below all key trend moving averages.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-03 00:00:00+00:00",
+ "last_candle": "2026-12-04 00:00:00+00:00",
  "events": []
 }
