@@ -211,6 +211,11 @@
    "date": "2026-12-05 00:00:00+00:00",
    "equity": 1000.0,
    "price": 43084.99
+  },
+  {
+   "date": "2026-12-06 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 46431.64
   }
  ],
  "ai_log": [
@@ -828,8 +833,23 @@
    "confidence": 0.99,
    "reason": "Price is in an extreme downward collapse far below all trend indicators with ATR spiking significantly amidst heavy selling volume.",
    "error": null
+  },
+  {
+   "date": "2026-12-06 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-07T07:59:44.658523+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 46431.64,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.95,
+   "reason": "ATR has spiked significantly above its recent range following a severe high-volume crash into a strong downtrend.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-05 00:00:00+00:00",
+ "last_candle": "2026-12-06 00:00:00+00:00",
  "events": []
 }
