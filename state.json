@@ -261,6 +261,11 @@
    "date": "2026-12-15 00:00:00+00:00",
    "equity": 1000.0,
    "price": 44298.43
+  },
+  {
+   "date": "2026-12-16 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 44035.43
   }
  ],
  "ai_log": [
@@ -1028,8 +1033,23 @@
    "confidence": 0.95,
    "reason": "Price is in an established severe downtrend well below all key moving averages while printing consecutive lower lows.",
    "error": null
+  },
+  {
+   "date": "2026-12-16 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-17T02:19:15.703342+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 44035.43,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.95,
+   "reason": "Price is in a severe downtrend well below all key moving averages, continuing to print lower lows and lower highs into the proposed entry.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-15 00:00:00+00:00",
+ "last_candle": "2026-12-16 00:00:00+00:00",
  "events": []
 }
