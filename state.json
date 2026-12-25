@@ -301,6 +301,11 @@
    "date": "2026-12-23 00:00:00+00:00",
    "equity": 1000.0,
    "price": 47067.22
+  },
+  {
+   "date": "2026-12-24 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 49208.07
   }
  ],
  "ai_log": [
@@ -1188,8 +1193,23 @@
    "confidence": 0.95,
    "reason": "Price remains in a severe downtrend far below the trend SMA and 21 EMA, with the latest candle printing a lower high and lower low that rejects the previous day's bounce.",
    "error": null
+  },
+  {
+   "date": "2026-12-24 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-25T03:09:12.117764+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 49208.07,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.95,
+   "reason": "Price remains significantly below the trend SMA of 69,628 and the fast EMA has not crossed above the slow EMA, contradicting long-only trend alignment.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-23 00:00:00+00:00",
+ "last_candle": "2026-12-24 00:00:00+00:00",
  "events": []
 }
