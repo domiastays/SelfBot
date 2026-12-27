@@ -311,6 +311,11 @@
    "date": "2026-12-25 00:00:00+00:00",
    "equity": 1000.0,
    "price": 49898.97
+  },
+  {
+   "date": "2026-12-26 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 49343.59
   }
  ],
  "ai_log": [
@@ -1228,8 +1233,23 @@
    "confidence": 0.85,
    "reason": "Price action shows steady higher highs and higher lows with contracting volatility and no signs of overextension.",
    "error": null
+  },
+  {
+   "date": "2026-12-26 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-27T00:44:50.071749+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 49343.59,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": null,
+   "confidence": null,
+   "reason": null,
+   "error": "RuntimeError('Gemini unavailable - gemini-3.8-flash: The read operation timed out; gemini-3.8-flash: HTTP 503; gemini-3.8-flash: The read operation timed out; found models: gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3.5-flash; gemini-flash-latest: HTTP 503; gemini-flash-latest: The read operation timed out; gemini-flash-latest: HTTP 503; gemini-2.5-flash: HTTP 404; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 503')"
   }
  ],
- "last_candle": "2026-12-25 00:00:00+00:00",
+ "last_candle": "2026-12-26 00:00:00+00:00",
  "events": []
 }
