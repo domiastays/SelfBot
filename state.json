@@ -321,6 +321,11 @@
    "date": "2026-12-27 00:00:00+00:00",
    "equity": 1000.0,
    "price": 49276.94
+  },
+  {
+   "date": "2026-12-28 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 49027.63
   }
  ],
  "ai_log": [
@@ -1268,8 +1273,23 @@
    "confidence": 0.85,
    "reason": "The proposed entry contradicts recent candle action with lower highs and consecutive lower closes rolling over near 50,700, while price remains heavily suppressed below the long-term trend SMA.",
    "error": null
+  },
+  {
+   "date": "2026-12-28 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2026-12-29T01:06:18.237189+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 49027.63,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.85,
+   "reason": "Price action contradicts a long entry with consecutive lower highs and downward momentum over the last three sessions.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-27 00:00:00+00:00",
+ "last_candle": "2026-12-28 00:00:00+00:00",
  "events": []
 }
