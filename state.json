@@ -341,6 +341,11 @@
    "date": "2026-12-31 00:00:00+00:00",
    "equity": 1000.0,
    "price": 49393.4
+  },
+  {
+   "date": "2027-01-01 00:00:00+00:00",
+   "equity": 1000.0,
+   "price": 47381.41
   }
  ],
  "ai_log": [
@@ -1348,8 +1353,23 @@
    "confidence": 0.85,
    "reason": "Price remains deep within a macro downtrend well below the 67.4k trend SMA, and the latest candle formed a prominent upper-wick rejection from 51.7k.",
    "error": null
+  },
+  {
+   "date": "2027-01-01 00:00:00+00:00",
+   "kind": "daily_read",
+   "ts": "2027-01-02T03:27:13.396417+00:00",
+   "mode": "enforce",
+   "model": "gemini-3.8-flash",
+   "pair": "BTC/USDT",
+   "rate": 47381.41,
+   "entry_tag": "daily_read (no live signal, hypothetical entry)",
+   "allowed": false,
+   "approve": false,
+   "confidence": 0.9,
+   "reason": "The proposed entry contradicts recent price action, which shows lower highs and strong selling pressure on the trigger candle while price remains well below the major trend SMA.",
+   "error": null
   }
  ],
- "last_candle": "2026-12-31 00:00:00+00:00",
+ "last_candle": "2027-01-01 00:00:00+00:00",
  "events": []
 }
